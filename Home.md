@@ -1,0 +1,37 @@
+React Native Introduction
+
+## Dependence:
+- Node
+    - download and install latest(or TLS) node version from node.js
+    - Use nvm to manager node version
+- Atom:
+    - use atom as editor
+    - install atom packages to help to write code
+        - linter-eslint
+        - react
+        - react-es6-snippets
+        - atom-react-native-css
+        - atom-react-native-autocomplete
+- React Native:
+    - Setup:
+        - Install Homebrew
+        - Install Xcode from Mac Store
+        - Dependencies
+            - brew install node
+            - brew install watchman
+            - (sudo) npm install -g react-native-cli
+        - Init RN Project
+            - react-native init AwesomeProject
+            - cd AwesomeProject
+        - Run and Test
+            - npm install
+            - npm start
+            - open the Xcode project in ios folder and run
+            - be cautious about "Cmd + T” when running in simulator
+    - Basic Concept:
+        - Component
+        - Props
+        - State
+        - Live Reload
+        - Hot Reload
+        - Guide and API Reference
